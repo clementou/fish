@@ -169,7 +169,7 @@ function cardHTML(t, i) {
   const isTasted = !!store.tasted[t.id];
   return `
     <article class="card ${isTasted ? "is-tasted" : ""}" data-id="${t.id}" tabindex="0" role="button"
-             aria-label="${t.brand} — ${t.name}" style="--d:${Math.min(i * 22, 420)}ms">
+             style="--d:${Math.min(i * 22, 420)}ms">
       ${tinHTML(t, { stamp: isTasted })}
       <div class="card-meta">
         <span class="card-medium">${t.medium}</span>

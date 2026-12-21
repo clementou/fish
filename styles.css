@@ -1,11 +1,33 @@
+@font-face {
+  font-family: "Fraunces";
+  font-style: normal;
+  font-weight: 100 900;
+  font-display: swap;
+  src: url("./fonts/fraunces-latin-standard-normal.woff2") format("woff2");
+}
+@font-face {
+  font-family: "Fraunces";
+  font-style: italic;
+  font-weight: 100 900;
+  font-display: swap;
+  src: url("./fonts/fraunces-latin-standard-italic.woff2") format("woff2");
+}
+@font-face {
+  font-family: "Inter";
+  font-style: normal;
+  font-weight: 100 900;
+  font-display: swap;
+  src: url("./fonts/inter-latin-wght-normal.woff2") format("woff2");
+}
+
 :root {
   --paper: #f6efe3;
   --paper-deep: #efe5d3;
   --card: #fdfaf3;
   --ink: #1e2a32;
   --ink-soft: #4a5a64;
-  --ink-faint: #8b9499;
-  --red: #c8402a;
+  --ink-faint: #626b70;
+  --red: #bf3926;
   --red-deep: #a93226;
   --gold: #d9a441;
   --sea: #2e6e63;
@@ -176,6 +198,7 @@ body {
 .hero-stage { display: grid; place-items: center; perspective: 900px; }
 
 .hero-tin {
+  aspect-ratio: 3 / 3.6;
   width: min(300px, 72vw);
   transform: rotate(3deg);
   transition: transform 0.5s cubic-bezier(0.22, 1, 0.36, 1);
